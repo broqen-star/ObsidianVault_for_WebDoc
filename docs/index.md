@@ -1,0 +1,3 @@
+ようこそ
+[[manual]]
+[[guideline]]

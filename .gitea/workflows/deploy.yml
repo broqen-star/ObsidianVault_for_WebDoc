@@ -1,0 +1,23 @@
+name: Build Docs
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: docker
+    steps:
+      - name: Checkout (local)
+        run: |
+          git clone "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" .
+
+      - name: Build site
+        run: mkdocs build --clean --site-dir site
+
+      - name: Copy site to volume
+        run: |
+          mkdir -p /data/site
+          cp -r site/* /data/site/
+          
+          

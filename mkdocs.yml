@@ -1,0 +1,16 @@
+site_name: WebDoc Sample
+
+theme:
+  name: material
+
+nav:
+  - Home: index.md
+  - Guidelines: guideline.md
+  - Manual: manual.md
+
+plugins:
+  - search
+  - ezlinks
+
+markdown_extensions:
+  - nl2br
